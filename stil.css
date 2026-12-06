@@ -1,0 +1,104 @@
+/* PAOS Kalender: gemeinsamer Stil für Startseite und Datenschutzerklärung.
+   Keine fremden Schriften, keine Skripte, keine Cookies. */
+:root {
+  --grund: #f6f7f4;
+  --tinte: #1c2630;
+  --leise: #56626c;
+  --linie: #c8d0c9;
+  --studium: #2b5c8a;
+  --frist: #a32638;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --grund: #151c22;
+    --tinte: #e6ebe7;
+    --leise: #a3afb8;
+    --linie: #3a4650;
+    --studium: #86b0dc;
+    --frist: #e47a88;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--grund); }
+body {
+  margin: 0;
+  color: var(--tinte);
+  background: var(--grund);
+  font-family: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+main, footer {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+main { padding-top: 4.5rem; }
+h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(2.4rem, 7vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}
+.einleitung {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+h2 {
+  margin: 2.4rem 0 0.4rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.2rem; }
+li { margin-bottom: 0.35rem; }
+a {
+  color: var(--studium);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 3px solid var(--studium);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.9em;
+}
+
+/* Die Zeitleiste: Erinnerungen vor einer Frist, das eine auffällige Element der Seite. */
+.zeitleiste {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2.6rem 0 0.4rem;
+}
+.zeitleiste .achse { stroke: var(--linie); stroke-width: 2; }
+.zeitleiste .spanne { stroke: var(--studium); stroke-width: 6; stroke-linecap: round; }
+.zeitleiste .punkt { fill: var(--grund); stroke: var(--studium); stroke-width: 3; }
+.zeitleiste .fahne { fill: var(--frist); }
+.zeitleiste text {
+  fill: var(--tinte);
+  font-family: inherit;
+  font-size: 15px;
+}
+.zeitleiste .frist-text { fill: var(--frist); font-weight: 700; }
+.zeitleiste-text {
+  margin: 0;
+  color: var(--leise);
+  font-size: 1rem;
+}
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.2rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--linie);
+  color: var(--leise);
+  font-size: 1rem;
+}
+footer p { margin: 0 0 0.3rem; }

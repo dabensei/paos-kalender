@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAOS Kalender</title>
+<meta name="description" content="PAOS Kalender trägt Fristen aus dem eigenen Studium in einen eigenen Google-Kalender ein.">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+  <h1>PAOS Kalender</h1>
+  <p class="einleitung">Ein privates Werkzeug, das die Fristen aus dem eigenen Studium in einen eigenen Google-Kalender namens „Studium“ einträgt.</p>
+
+  <svg class="zeitleiste" viewBox="0 0 560 96" role="img" aria-labelledby="zeitleiste-titel">
+    <title id="zeitleiste-titel">Erinnerungen 14 Tage, 3 Tage und 1 Tag vor jeder Frist</title>
+    <line class="achse" x1="8" y1="48" x2="552" y2="48"/>
+    <line class="spanne" x1="40" y1="48" x2="500" y2="48"/>
+    <circle class="punkt" cx="40" cy="48" r="7"/>
+    <circle class="punkt" cx="400" cy="48" r="7"/>
+    <circle class="punkt" cx="466" cy="48" r="7"/>
+    <path class="fahne" d="M500 20 L500 76 L506 76 L506 44 L530 36 L506 28 L506 20 Z"/>
+    <text x="40" y="86" text-anchor="middle">14 Tage</text>
+    <text x="400" y="86" text-anchor="middle">3 Tage</text>
+    <text x="466" y="86" text-anchor="middle">1 Tag</text>
+    <text class="frist-text" x="512" y="14" text-anchor="middle">Frist</text>
+  </svg>
+  <p class="zeitleiste-text">Jede Frist wird ein kurzer Termin. Google erinnert zwei Wochen, drei Tage und einen Tag vorher.</p>
+
+  <h2>Was die App darf</h2>
+  <p>Sie nutzt nur die Google-Berechtigung <code>calendar.app.created</code>. Damit legt sie eigene Kalender an und schreibt Termine ausschließlich dort hinein. Andere Kalender kann sie weder sehen noch ändern.</p>
+
+  <h2>Was sie nicht tut</h2>
+  <p>Sie liest keine E-Mails, Kontakte oder Profilangaben, gibt nichts an Dritte weiter und zeigt keine Werbung.</p>
+
+  <h2>Wer sie nutzt</h2>
+  <p>Nur ihr Betreiber, für das eigene Studium. Es gibt kein Angebot für andere und keine Anmeldung für fremde Konten.</p>
+
+  <p><a href="datenschutz.html">Datenschutzerklärung</a></p>
+</main>
+<footer>
+  <p>Kontakt über <a href="https://github.com/dabensei">github.com/dabensei</a></p>
+  <p>Stand: 6. Dezember 2026</p>
+</footer>
+</body>
+</html>
